@@ -20,7 +20,7 @@ public class Developer {
         // You may use just the name that is used on <https://bit.ly/cs156-f25-teams>
         // i.e. your first name, or your first and initial of last name
 
-        return "Chris G.";
+        return "Longjiao C.";
     }
 
     /**
@@ -43,7 +43,7 @@ public class Developer {
         Team team = new Team("f25-xx");
         team.addMember("Alice");
         team.addMember("Bob");
-        team.addMember("Chris G.");
+        team.addMember("Longjiao C.");
         team.addMember("Danny");
         team.addMember("Eve");
         team.addMember("Frances");

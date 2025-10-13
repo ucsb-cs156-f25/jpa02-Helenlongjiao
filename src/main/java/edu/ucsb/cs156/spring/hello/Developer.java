@@ -38,14 +38,13 @@ public class Developer {
      */
     
     public static Team getTeam() {
-        // TODO: Change this to your team name
-        Team team = new Team("f25-xx");
-        team.addMember("Alice");
-        team.addMember("Bob");
+        Team team = new Team("f25-06");
+        team.addMember("Abhiram A.");
+        team.addMember("Andrew S.");
         team.addMember("Longjiao C.");
-        team.addMember("Danny");
-        team.addMember("Eve");
-        team.addMember("Frances");
+        team.addMember("Austin C.");
+        team.addMember("Julia L.");
+        team.addMember("Natalie F.");
         return team;
     }
 }

@@ -29,7 +29,7 @@ public class Developer {
      */
 
     public static String getGithubId() {
-        return "helenlongjiao";
+        return "Helenlongjiao";
     }
 
     /**
@@ -39,12 +39,12 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("f25-06");
-        team.addMember("Abhiram A.");
-        team.addMember("Andrew S.");
-        team.addMember("Longjiao C.");
-        team.addMember("Austin C.");
-        team.addMember("Julia L.");
-        team.addMember("Natalie F.");
+        team.addMember("ABHIRAM");
+        team.addMember("ANDREW ZHUO");
+        team.addMember("JULIA");
+        team.addMember("AUSTIN");
+        team.addMember("LONGJIAO");
+        team.addMember("NATALIE MARIE");
         return team;
     }
 }

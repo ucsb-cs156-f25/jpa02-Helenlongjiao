@@ -27,7 +27,7 @@ public class DeveloperTest {
 
     @Test
     public void getGithubId_returns_correct_githubId() {
-        assertEquals("helenlongjiao", Developer.getGithubId());
+        assertEquals("Helenlongjiao", Developer.getGithubId());
     }
 
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
@@ -41,14 +41,14 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team t = Developer.getTeam();
-
-        assertTrue(t.getMembers().contains("Abhiram A."), "Team should contain Abhiram A.");
-        assertTrue(t.getMembers().contains("Andrew S."), "Team should contain Andrew S.");
-        assertTrue(t.getMembers().contains("Longjiao C."), "Team should contain Longjiao C.");
-        assertTrue(t.getMembers().contains("Austin C."), "Team should contain Austin C.");
-        assertTrue(t.getMembers().contains("Julia L."), "Team should contain Julia L.");
-        assertTrue(t.getMembers().contains("Natalie F."), "Team should contain Natalie F.");
+        assertTrue(t.getMembers().contains("ABHIRAM"), "Team should contain ABHIRAM");
+        assertTrue(t.getMembers().contains("ANDREW ZHUO"), "Team should contain ANDREW ZHUO");
+        assertTrue(t.getMembers().contains("JULIA"), "Team should contain JULIA");
+        assertTrue(t.getMembers().contains("AUSTIN"), "Team should contain AUSTIN");
+        assertTrue(t.getMembers().contains("LONGJIAO"), "Team should contain LONGJIAO");
+        assertTrue(t.getMembers().contains("NATALIE MARIE"), "Team should contain NATALIE MARIE");
     }
+
 
 
 }
